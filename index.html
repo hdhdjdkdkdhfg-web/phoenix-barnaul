@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phoenix — Киберспортивный клуб 24/7</title>
+  <meta name="description" content="Киберспортивный клуб Phoenix: современные игровые залы, мощные компьютеры, приставки PS5, система лояльности и киберспортивные турниры 24/7." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ШАПКА САЙТА (прозрачная поверх Hero на десктопе, как на headshot24.ru) -->
+  <header class="header" id="top">
+    <div class="header__inner">
+      <a href="#top" class="header__logo" aria-label="Phoenix — На главную">
+        <img src="assets/phoenix-logo.png" alt="PHOENIX" class="header__logo-img" />
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#zones" class="nav__link">Цены</a>
+          </li>
+          <li class="nav__item">
+            <a href="#zones" class="nav__link">Зоны клуба</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contacts" class="nav__link">Наш клуб</a>
+          </li>
+          <li class="nav__item nav__item--has-sub">
+            <button type="button" class="nav__link nav__sub-toggle" aria-expanded="false">
+              Услуги
+              <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </button>
+            <ul class="nav__dropdown">
+              <li><a href="#clubs">Игровые ПК и PS5</a></li>
+              <li><a href="#games">Каталог игр</a></li>
+              <li><a href="#zones">Зоны клуба</a></li>
+              <li><a href="#contacts">Дни рождения</a></li>
+            </ul>
+          </li>
+          <li class="nav__item nav__item--has-sub">
+            <button type="button" class="nav__link nav__sub-toggle" aria-expanded="false">
+              Для бизнеса
+              <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </button>
+            <ul class="nav__dropdown">
+              <li><a href="#contacts">Сотрудничество</a></li>
+              <li><a href="#contacts">Реклама в клубах</a></li>
+              <li><a href="#contacts">Корпоративные турниры</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <button type="button" class="nav__link js-open-feedback">Оставить отзыв</button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__right">
+        <a href="tel:+79835484843" class="header__phone">+7 (983) 548-48-43</a>
+        <div class="header__socials">
+          <a href="https://vk.com" target="_blank" rel="noopener noreferrer" class="circle-social circle-social--header" aria-label="ВКонтакте">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.78 17.55c-5.47 0-8.59-3.75-8.72-9.99h2.74c.09 4.58 2.11 6.52 3.71 6.92V7.56h2.58v3.95c1.58-.17 3.24-1.97 3.8-3.95h2.58c-.43 2.44-2.23 4.24-3.51 4.98 1.28.6 3.33 2.17 4.11 5.01h-2.84c-.61-1.9-2.13-3.37-4.13-3.57v3.57h-.32Z"/>
+            </svg>
+          </a>
+          <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="circle-social circle-social--header" aria-label="Telegram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M21.2 4.35 2.93 11.4c-1.25.5-1.24 1.2-.23 1.5l4.69 1.47 10.85-6.85c.51-.31.98-.14.6.2l-8.79 7.93-.32 4.62c.47 0 .68-.22.95-.47l2.27-2.21 4.73 3.49c.87.48 1.5.23 1.71-.8l3.1-14.62c.32-1.27-.49-1.85-1.29-1.31Z"/>
+            </svg>
+          </a>
+        </div>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. ГЛАВНАЯ СЕКЦИЯ (HERO) — улучшенное HD-фото на заднем плане за текстом -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/hero-bg-hd.png" alt="" class="hero__bg-img" fetchpriority="high" />
+        <div class="hero__bg-shade"></div>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__left">
+          <h1 class="hero__heading" id="heroHeading">
+            <span class="hero__wordmark cyan">PHOENIX</span>
+            <span class="hero__subtitle">Киберспортивный клуб</span>
+          </h1>
+
+          <div class="hero__actions">
+            <a href="#contacts" class="btn-rect btn-rect--white">Забронировать</a>
+            <a href="#zones" class="btn-rect btn-rect--outline">Посмотреть цены</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛИТЕЛЬ С ОБЪЁМНЫМИ ОГРАДИТЕЛЬНЫМИ ЛЕНТАМИ (без растяжения, с бесшовным 3D-продолжением) -->
+    <div class="hazard-tapes-divider" role="img" aria-label="Объёмные жёлто-чёрные оградительные ленты"></div>
+
+    <!-- 2. СЕКЦИЯ «НАШ КЛУБ» (буллиты слева, 3 вертикальных фото справа) -->
+    <section class="section clubs-sec" id="clubs" aria-labelledby="clubsTitle">
+      <div class="container clubs-sec__grid">
+        <div class="clubs-sec__left">
+          <h2 class="sec-title" id="clubsTitle">НАШ КЛУБ</h2>
+
+          <ul class="clubs-list">
+            <li>4 ПК зоны</li>
+            <li>Зона PS5</li>
+            <li>Напитки и закуски</li>
+            <li>Новый уровень</li>
+          </ul>
+        </div>
+
+        <div class="clubs-sec__reels" aria-label="Фотографии клуба PHOENIX">
+          <div class="club-photo-card">
+            <img src="assets/club-photo-1.jpg" alt="Вход в киберспортивный клуб PHOENIX" loading="lazy" />
+          </div>
+
+          <div class="club-photo-card">
+            <img src="assets/club-photo-2.jpg" alt="Зона рецепции и логотип PHOENIX CYBERARENA" loading="lazy" />
+          </div>
+
+          <div class="club-photo-card">
+            <img src="assets/club-photo-3.jpg" alt="Игровой зал клуба PHOENIX" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СЕКЦИЯ «ЗОНА КЛУБА» (в стиле kiberpride.ru: Стандарт, VIP, PS-зона, без картинок) -->
+    <section class="section club-zones" id="zones" aria-labelledby="clubZonesTitle">
+      <div class="container club-zones__in">
+        <h2 class="club-zones__title" id="clubZonesTitle">
+          <span class="club-zones__title-left">ЗОНЫ</span>
+          <span class="club-zones__title-right">КЛУБА</span>
+        </h2>
+
+        <div class="club-zones__items">
+          <!-- 1. Зал Game -->
+          <article class="club-zones__item">
+            <div class="club-zones__item-body">
+              <h3 class="club-zones__item-title club-zones__item-title--inline">
+                <span>ЗАЛ</span>
+                <img src="assets/game-sticker.png?v=2" alt="GAME" class="club-zones__title-sticker" />
+              </h3>
+            </div>
+            <ul class="zone-prices">
+              <li>1 час - зал Game - <span class="zone-price-val">60 рублей</span></li>
+              <li>2 часа - зал Game - <span class="zone-price-val">115 рублей</span></li>
+              <li>3 часа - зал Game - <span class="zone-price-val">170 рублей</span></li>
+              <li>5 часов - зал Game - <span class="zone-price-val">280 рублей</span></li>
+              <li>Ночь вс-чт - зал Game - <span class="zone-price-val">290 рублей</span></li>
+              <li>Ночь пт-сб - зал Game - <span class="zone-price-val">340 рублей</span></li>
+              <li>Пакет «Утро» - зал Game - <span class="zone-price-val">185 рублей</span></li>
+            </ul>
+          </article>
+
+          <!-- 2. Зал Арена -->
+          <article class="club-zones__item club-zones__item--reverse">
+            <div class="club-zones__item-body">
+              <h3 class="club-zones__item-title club-zones__item-title--inline">
+                <span>ЗАЛ</span>
+                <img src="assets/arena-sticker.png" alt="ARENA" class="club-zones__title-sticker club-zones__title-sticker--arena" />
+              </h3>
+            </div>
+            <ul class="zone-prices">
+              <li>1 час - зал Arena - <span class="zone-price-val">80 рублей</span></li>
+              <li>2 часа - зал Arena - <span class="zone-price-val">155 рублей</span></li>
+              <li>3 часа - зал Arena - <span class="zone-price-val">230 рублей</span></li>
+              <li>5 часов - зал Arena - <span class="zone-price-val">360 рублей</span></li>
+              <li>Ночь вс-чт - зал Arena - <span class="zone-price-val">390 рублей</span></li>
+              <li>Ночь пт-сб - зал Arena - <span class="zone-price-val">440 рублей</span></li>
+              <li>Пакет «Утро» - зал Arena - <span class="zone-price-val">235 рублей</span></li>
+            </ul>
+          </article>
+
+          <!-- 3. Зал Cyber Room -->
+          <article class="club-zones__item">
+            <div class="club-zones__item-body">
+              <h3 class="club-zones__item-title club-zones__item-title--inline">
+                <span>ЗАЛ</span>
+                <img src="assets/cyber-sticker.png" alt="CYBER" class="club-zones__title-sticker club-zones__title-sticker--cyber" />
+              </h3>
+            </div>
+            <ul class="zone-prices">
+              <li>1 час - зал Cyber Room - <span class="zone-price-val">100 рублей</span></li>
+              <li>2 часа - зал Cyber Room - <span class="zone-price-val">195 рублей</span></li>
+              <li>3 часа - зал Cyber Room - <span class="zone-price-val">280 рублей</span></li>
+              <li>5 часов - зал Cyber Room - <span class="zone-price-val">440 рублей</span></li>
+              <li>Ночь вс-чт - зал Cyber Room - <span class="zone-price-val">490 рублей</span></li>
+              <li>Ночь пт-сб - зал Cyber Room - <span class="zone-price-val">540 рублей</span></li>
+              <li>Пакет «Утро» - зал Cyber Room - <span class="zone-price-val">285 рублей</span></li>
+            </ul>
+          </article>
+
+          <!-- 4. Зал PRO 360 -->
+          <article class="club-zones__item club-zones__item--reverse">
+            <div class="club-zones__item-body">
+              <h3 class="club-zones__item-title club-zones__item-title--inline">
+                <span>ЗАЛ</span>
+                <img src="assets/pro360-sticker.png" alt="PRO 360" class="club-zones__title-sticker club-zones__title-sticker--pro360" />
+              </h3>
+            </div>
+            <ul class="zone-prices">
+              <li>1 час - зал PRO 360 - <span class="zone-price-val">120 рублей</span></li>
+              <li>2 часа - зал PRO 360 - <span class="zone-price-val">235 рублей</span></li>
+              <li>3 часа - зал PRO 360 - <span class="zone-price-val">330 рублей</span></li>
+              <li>5 часов - зал PRO 360 - <span class="zone-price-val">520 рублей</span></li>
+              <li>Ночь вс-чт - зал PRO 360 - <span class="zone-price-val">590 рублей</span></li>
+              <li>Ночь пт-сб - зал PRO 360 - <span class="zone-price-val">640 рублей</span></li>
+              <li>Пакет «Утро» - зал PRO 360 - <span class="zone-price-val">335 рублей</span></li>
+            </ul>
+          </article>
+
+          <!-- 5. PS-зона -->
+          <article class="club-zones__item club-zones__item--reverse club-zones__item--ps5-row">
+            <div class="club-zones__item-body">
+              <h3 class="club-zones__item-title club-zones__item-title--inline club-zones__item-title--ps5">
+                <img src="assets/ps5-logo.png" alt="PS5" class="club-zones__title-sticker club-zones__title-sticker--ps5" />
+                <span>-ЗОНА</span>
+              </h3>
+            </div>
+            <ul class="zone-prices zone-prices--ps5">
+              <li>1 час - PS4 - <span class="zone-price-val">100 рублей</span></li>
+              <li>3 часа - PS4 - <span class="zone-price-val">200 рублей</span></li>
+              <li>1 час - PS5 - <span class="zone-price-val">250 рублей</span></li>
+              <li>3 часа - PS5 - <span class="zone-price-val">600 рублей</span></li>
+            </ul>
+            <div class="club-zones__item-media club-zones__item-media--controller">
+              <img src="assets/ps5-controller.png" alt="Геймпад DualSense" loading="lazy" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. СЕКЦИЯ «НАШИ ИГРЫ» (авто-слайдер из 20 карточек игр с заглушками постеров) -->
+    <section class="section games-sec" id="games" aria-labelledby="gamesTitle">
+      <div class="container games-sec__head">
+        <h2 class="sec-title" id="gamesTitle">НАШИ ИГРЫ</h2>
+      </div>
+
+      <div class="games-slider">
+        <button type="button" class="slider-arrow slider-arrow--left" id="gamesPrev" aria-label="Предыдущая игра">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M15 19l-7-7 7-7"/>
+          </svg>
+        </button>
+
+        <div class="games-slider__viewport" id="gamesViewport">
+          <div class="games-slider__track" id="gamesTrack">
+            <!-- Карточки 20 игр рендерятся из JS с единообразными заглушками постеров + текстовая карточка #20 -->
+          </div>
+        </div>
+
+        <button type="button" class="slider-arrow slider-arrow--right" id="gamesNext" aria-label="Следующая игра">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M9 5l7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="games-dashes" id="gamesDashes" aria-hidden="true"></div>
+    </section>
+
+    <!-- 6. СЕКЦИЯ КОНТАКТОВ И КАРТЫ (слева адрес и кнопка Записаться, справа большая карта 2ГИС) -->
+    <section class="section contacts-sec" id="contacts" aria-labelledby="contactsTitle">
+      <div class="container">
+        <h2 class="sec-title contacts-sec__title" id="contactsTitle">ЗАПИСАТЬСЯ</h2>
+      </div>
+      <div class="container contacts-sec__grid">
+        <div class="contacts-sec__info">
+          <a href="tel:+79835484843" class="contacts-sec__phone">+7 (983) 548-48-43</a>
+          <p class="contacts-sec__hours">Режим работы: 24/7</p>
+
+          <div class="contacts-branches">
+            <div class="contact-branch is-active">
+              <h3>PHOENIX</h3>
+              <p>г. Барнаул, Центральный район, Красноармейский проспект, 69Б, 2 этаж</p>
+            </div>
+
+            <button type="button" class="btn-booking-branch js-open-signup">
+              Записаться
+            </button>
+          </div>
+
+          <div class="contacts-sec__socials">
+            <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="circle-social circle-social--contacts" aria-label="Telegram-бот клуба">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.2 4.35 2.93 11.4c-1.25.5-1.24 1.2-.23 1.5l4.69 1.47 10.85-6.85c.51-.31.98-.14.6.2l-8.79 7.93-.32 4.62c.47 0 .68-.22.95-.47l2.27-2.21 4.73 3.49c.87.48 1.5.23 1.71-.8l3.1-14.62c.32-1.27-.49-1.85-1.29-1.31Z"/>
+              </svg>
+            </a>
+            <a href="https://vk.com" target="_blank" rel="noopener noreferrer" class="circle-social circle-social--contacts" aria-label="Группа ВКонтакте">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.78 17.55c-5.47 0-8.59-3.75-8.72-9.99h2.74c.09 4.58 2.11 6.52 3.71 6.92V7.56h2.58v3.95c1.58-.17 3.24-1.97 3.8-3.95h2.58c-.43 2.44-2.23 4.24-3.51 4.98 1.28.6 3.33 2.17 4.11 5.01h-2.84c-.61-1.9-2.13-3.37-4.13-3.57v3.57h-.32Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Правая колонка: большая реальная карта 2ГИС -->
+        <div class="map-widget" aria-label="Карта 2ГИС — киберспортивный клуб PHOENIX">
+          <iframe
+            class="map-widget__iframe"
+            src="https://widgets.2gis.com/widget?type=firmsonmap&options=%7B%22pos%22%3A%7B%22lat%22%3A53.339632%2C%22lon%22%3A83.77111%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22barnaul%22%7D%2C%22org%22%3A%2270000001039574377%22%7D&lang=ru"
+            title="Карта 2ГИС — г. Барнаул, Центральный район, Красноармейский проспект, 69Б, 2 этаж"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+
+          <div class="map-widget__bottom">
+            <a href="https://2gis.ru/barnaul/firm/70000001039574377" target="_blank" rel="noopener noreferrer" class="map-widget__ymaps">
+              Открыть в 2ГИС
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. ПОДВАЛ САЙТА (FOOTER) -->
+  <footer class="footer">
+    <img src="assets/caution-sign.png?v=2" alt="Осторожно, скользкий пол" class="footer__caution-sign" loading="lazy" />
+    <div class="container footer__inner">
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#top">Главная</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#zones">Цены</a>
+        <a href="#clubs">Услуги</a>
+        <button type="button" class="footer__link-btn js-open-rules" data-doc="rules">Правила клуба</button>
+        <a href="#contacts">Сотрудничество</a>
+        <button type="button" class="footer__link-btn js-open-rules" data-doc="visit">Правила посещения клуба</button>
+        <button type="button" class="footer__link-btn js-open-rules" data-doc="privacy">Политика обработки персональных данных</button>
+      </nav>
+
+      <a href="#top" class="footer__logo-link" aria-label="PHOENIX — Наверх">
+        <img src="assets/phoenix-logo.png" alt="Эмблема PHOENIX" class="footer__logo-img" />
+      </a>
+
+      <p class="footer__copy">© 2026 PHOENIX — Киберспортивный клуб 24/7</p>
+    </div>
+  </footer>
+
+  <!-- ПЛАВАЮЩИЕ ВИДЖЕТЫ ВНИЗУ СПРАВА (Cookies + Онлайн-чат «Напишите нам, мы онлайн!») -->
+  <div class="cookie-bar" id="cookieBar" role="region" aria-label="Уведомление об использовании Cookies">
+    <p>Мы используем Cookies для корректной работы сайта и улучшения вашего опыта. Оставаясь на сайте, вы соглашаетесь с их использованием.</p>
+    <button type="button" class="cookie-bar__btn" id="cookieAcceptBtn">Принять</button>
+  </div>
+
+  <div class="online-chat" id="onlineChat">
+    <div class="online-chat__window" id="chatWindow" hidden>
+      <div class="online-chat__header">
+        <strong>Администратор PHOENIX 24/7</strong>
+        <button type="button" id="chatCloseBtn" aria-label="Свернуть чат">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="online-chat__body">
+        <p>Здравствуйте! Подскажем наличие свободных мест в залах Game, Arena, Cyber, PRO 360 и PS5-зоне и поможем записаться.</p>
+        <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="btn-rect btn-rect--cyan btn-rect--full">Перейти в Telegram-бот</a>
+        <a href="#contacts" class="btn-rect btn-rect--outline-dark btn-rect--full js-chat-to-contacts">Забронировать онлайн</a>
+      </div>
+    </div>
+
+    <button type="button" class="online-chat__tab" id="chatTabBtn" aria-expanded="false">
+      Напишите нам, мы онлайн!
+    </button>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО: ЗАПИСЬ В КЛУБ -->
+  <div class="modal" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupModalTitle" hidden>
+    <div class="modal__overlay js-close-modals"></div>
+    <div class="modal__box">
+      <div class="modal__head">
+        <h2 id="signupModalTitle">Запись в клуб PHOENIX</h2>
+        <button type="button" class="modal__close js-close-modals" aria-label="Закрыть">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="signupForm" class="modal-form" novalidate>
+        <div class="field-grid">
+          <label class="field">
+            <span>Выберите зону</span>
+            <select id="signupZone" name="zone">
+              <option value="game">Зал Game (от 60 ₽)</option>
+              <option value="arena">Зал Arena (от 80 ₽)</option>
+              <option value="cyber">Зал Cyber (от 100 ₽)</option>
+              <option value="pro360">Зал PRO 360 (от 120 ₽)</option>
+              <option value="ps4">PS4 (от 100 ₽)</option>
+              <option value="ps5">PS5 (от 250 ₽)</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Тариф / пакет</span>
+            <select id="signupTariff" name="tariff">
+              <option value="1h">1 час</option>
+              <option value="2h">2 часа</option>
+              <option value="3h">3 часа</option>
+              <option value="5h">5 часов</option>
+              <option value="night_wd">Ночь вс-чт</option>
+              <option value="night_we">Ночь пт-сб</option>
+              <option value="morning">Пакет «Утро»</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="field-grid">
+          <label class="field">
+            <span>Примерное время прихода</span>
+            <input type="datetime-local" id="signupArrival" required />
+          </label>
+
+          <label class="field">
+            <span>Количество мест</span>
+            <select id="signupSeats" name="seats">
+              <option value="1">1 место</option>
+              <option value="2">2 места рядом</option>
+              <option value="3">3 места рядом</option>
+              <option value="4">4 места рядом</option>
+              <option value="5">5 мест (команда)</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Телефон для связи</span>
+          <input type="tel" id="signupPhone" placeholder="+7 (999) 000-00-00" required />
+          <small class="field__error" id="signupPhoneErr" hidden>Введите корректный номер телефона</small>
+        </label>
+
+        <label class="field">
+          <span>Комментарий (по желанию)</span>
+          <input type="text" id="signupNote" placeholder="Например: запустить CS2, приставка PS5 с 2 геймпадами" />
+        </label>
+
+        <div class="signup-total">
+          <span>Итого по тарифу:</span>
+          <strong id="signupTotalPrice">60 ₽</strong>
+        </div>
+
+        <button type="submit" class="btn-rect btn-rect--cyan btn-rect--full">Записаться</button>
+      </form>
+
+      <div id="signupDone" class="modal-done" hidden>
+        <h3>Вы записаны!</h3>
+        <p id="signupDoneText"></p>
+        <button type="button" class="btn-rect btn-rect--white btn-rect--full js-close-modals">Отлично</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО: ОСТАВИТЬ ОТЗЫВ -->
+  <div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="feedbackModalTitle" hidden>
+    <div class="modal__overlay js-close-modals"></div>
+    <div class="modal__box">
+      <div class="modal__head">
+        <h2 id="feedbackModalTitle">Оставить отзыв</h2>
+        <button type="button" class="modal__close js-close-modals" aria-label="Закрыть окно отзыва">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <form id="feedbackForm" class="modal-form">
+        <label class="field">
+          <span>Клуб посещения</span>
+          <select name="club">
+            <option>PHOENIX — г. Барнаул, Красноармейский пр-т, 69Б, 2 этаж</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Ваше имя или никнейм</span>
+          <input type="text" name="author" placeholder="Игрок" required />
+        </label>
+        <label class="field">
+          <span>Комментарий</span>
+          <textarea name="comment" rows="4" placeholder="Поделитесь впечатлениями о железе, девайсах и работе администраторов..." required></textarea>
+        </label>
+        <button type="submit" class="btn-rect btn-rect--cyan btn-rect--full">Отправить отзыв</button>
+      </form>
+      <div id="feedbackDone" class="modal-done" hidden>
+        <h3>Спасибо за обратную связь!</h3>
+        <p>Ваш отзыв передан управляющему сети PHOENIX.</p>
+        <button type="button" class="btn-rect btn-rect--white btn-rect--full js-close-modals">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО: ПРОСМОТР ЗАГЛУШКИ / ПРАВИЛ -->
+  <div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle" hidden>
+    <div class="modal__overlay js-close-modals"></div>
+    <div class="modal__box">
+      <div class="modal__head">
+        <h2 id="infoModalTitle">Информация</h2>
+        <button type="button" class="modal__close js-close-modals" aria-label="Закрыть">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="infoModalBody" class="info-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
